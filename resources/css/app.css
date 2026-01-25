@@ -1,12 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Martel:wght@400;700&display=swap');
-@tailwind base;
+/* @tailwind base; */
 @tailwind components;
 @tailwind utilities;
 
 [x-cloak] {
     display: none;
 }
-
 
 
 html {
@@ -82,10 +81,11 @@ input[type='number'] {
   -moz-appearance: textfield; /* Firefox */
 }
 
-.basicInput {
+/* .basicInput {
   height: 25px !important;
   outline: none !important;
 }
+
 .basicInput:focus {
   border-width: 2px !important;
-}
+} */
