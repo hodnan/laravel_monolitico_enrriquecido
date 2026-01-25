@@ -1,0 +1,13 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class CountValue extends Model
+{
+     protected $fillable = [
+        'value'
+    ];
+
+}
