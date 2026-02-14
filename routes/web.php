@@ -7,7 +7,7 @@ use Illuminate\Foundation\Application;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 use Illuminate\Support\Facades\Broadcast;
-
+use Illuminate\Http\Request;
 
 
 Route::get('/', function () {
@@ -25,4 +25,7 @@ Route::middleware(['auth:sanctum', config('jetstream.auth_session'), 'verified',
         Route::get('/chat', [ChatController::class, 'index'])->name('chat');
         Route::post('/chat/store', [ChatController::class, 'store'])->name('chat.store');
         Route::post('/count-value', [CountValueController::class, 'store'])->name('count-value');
+         Route::get('/teste', function (Request $request) {
+            return $request->user();
+        });
     });
