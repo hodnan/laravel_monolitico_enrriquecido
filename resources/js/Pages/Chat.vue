@@ -54,8 +54,19 @@ const submit = () => {
     });
 };
 
+const getAccount = async () => {
+    
+    await axios.get("teste")
+    .then((response) => {
+        console.log(response)
+    }).catch(error => {
+        console.log(error)
+    });
+};
+
 
 onMounted(()=>{
+    
     // 1. Pega os parâmetros da URL atual
     const urlParams = new URLSearchParams(window.location.search);
     const toIdFromUrl = urlParams.get('to_id');
@@ -79,6 +90,8 @@ onMounted(()=>{
             chatMessages.value.push(response)
         }
     })
+
+    
 })
 
 </script>
@@ -87,7 +100,7 @@ onMounted(()=>{
     <AppLayout title="Chat">
         <v-navigation-drawer permanent>
             <v-divider></v-divider>
-            <!-- <pre>{{ chatUser }}</pre> -->
+            <v-btn @click="getAccount()" text="xxx"/>
 
             <v-list>
                 <v-list-item
